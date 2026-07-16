@@ -1,0 +1,15 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "security-diff-review",
+  "description": "A portable agent skill for threat-focused review of security-sensitive changes.",
+  "owner": {
+    "name": "Community Maintainers"
+  },
+  "plugins": [
+    {
+      "name": "security-diff-review",
+      "source": "./plugins/security-diff-review",
+      "description": "Review code and configuration changes for concrete security regressions without exposing sensitive values."
+    }
+  ]
+}

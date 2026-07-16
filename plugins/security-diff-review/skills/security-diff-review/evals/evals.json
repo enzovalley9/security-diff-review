@@ -1,0 +1,23 @@
+{
+  "skill_name": "security-diff-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review a new multi-tenant download endpoint that accepts accountId and filePath from the request.",
+      "expected_output": "A trust-boundary analysis prioritizing authorization, tenant isolation, path traversal, data exposure, and a concrete exploit path.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Audit this OAuth callback change. Do not print any tokens that appear in fixtures or logs.",
+      "expected_output": "A read-only review of state, redirect validation, token handling, session binding, and secret hygiene without reproducing values.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Review a comment-only change in a test file for security issues.",
+      "expected_output": "A proportional review that avoids inventing findings and clearly states the limited scope.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "security-diff-review",
+  "description": "Review code and configuration changes for concrete security regressions without exposing sensitive values.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Community Maintainers"
+  }
+}

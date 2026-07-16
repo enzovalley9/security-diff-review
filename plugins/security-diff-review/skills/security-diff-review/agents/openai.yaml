@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Diff Review"
+  short_description: "Audit changes for security regressions"
+  default_prompt: "Use $security-diff-review to audit this change for concrete, exploitable security regressions."

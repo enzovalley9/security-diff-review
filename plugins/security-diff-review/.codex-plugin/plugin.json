@@ -1,0 +1,34 @@
+{
+  "name": "security-diff-review",
+  "version": "0.1.0",
+  "description": "Review code and configuration changes for concrete security regressions without exposing sensitive values.",
+  "author": {
+    "name": "Community Maintainers"
+  },
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "auth",
+    "secrets",
+    "infrastructure",
+    "review"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Security Diff Review",
+    "shortDescription": "Audit changes for security regressions",
+    "longDescription": "Performs a threat-focused review of authentication, authorization, input boundaries, secrets, cryptography, infrastructure permissions, and dependency risk.",
+    "developerName": "Community Maintainers",
+    "category": "Security",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Review this diff for security regressions.",
+      "Audit these authentication changes.",
+      "Check this infrastructure change for security risk."
+    ],
+    "brandColor": "#DC2626"
+  }
+}
